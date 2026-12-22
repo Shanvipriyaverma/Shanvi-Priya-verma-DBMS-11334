@@ -1,0 +1,42 @@
+psql:C:/Users/shanv/OneDrive/Desktop/DBMS Assignment/DBMS-Practical-Shanvi-Priya-Verma-11334/Unit_2/Unit_2_Q2_1.sql:21: NOTICE:  drop cascades to 8 other objects
+DETAIL:  drop cascades to table dbms_u2_q21.department
+drop cascades to table dbms_u2_q21.student
+drop cascades to table dbms_u2_q21.student_skill
+drop cascades to table dbms_u2_q21.company
+drop cascades to table dbms_u2_q21.job
+drop cascades to table dbms_u2_q21.application
+drop cascades to table dbms_u2_q21.interview
+drop cascades to view dbms_u2_q21.v_student_placement_profile
+DROP SCHEMA
+CREATE SCHEMA
+SET
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE VIEW
+INSERT 0 1
+INSERT 0 1
+INSERT 0 2
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+ student_id | first_name | last_name | department_name  | graduation_year | age_years
+------------+------------+-----------+------------------+-----------------+-----------
+          1 | Ira        | Mehta     | Computer Science |            2027 |        22
+(1 row)
+
+ first_name | last_name | skill_name | proficiency
+------------+-----------+------------+--------------
+ Ira        | Mehta     | Python     | advanced
+ Ira        | Mehta     | SQL        | intermediate
+(2 rows)
+
+    company_name     |  job_title   |   status    | round_number | outcome
+---------------------+--------------+-------------+--------------+---------
+ Northstar Analytics | Data Analyst | shortlisted |            1 | pending
+(1 row)

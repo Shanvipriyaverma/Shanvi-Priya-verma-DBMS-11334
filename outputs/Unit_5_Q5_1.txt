@@ -1,0 +1,27 @@
+psql:C:/Users/shanv/OneDrive/Desktop/DBMS Assignment/DBMS-Practical-Shanvi-Priya-Verma-11334/Unit_5/Unit_5_Q5_1.sql:13: NOTICE:  drop cascades to 4 other objects
+DETAIL:  drop cascades to table dbms_u5_q51.employee
+drop cascades to table dbms_u5_q51.salary_transaction
+drop cascades to function dbms_u5_q51.calculate_net_salary(numeric,numeric,numeric)
+drop cascades to function dbms_u5_q51.process_monthly_payroll(integer,date)
+DROP SCHEMA
+CREATE SCHEMA
+SET
+CREATE TABLE
+CREATE TABLE
+CREATE FUNCTION
+CREATE PROCEDURE
+INSERT 0 3
+ example_net_salary
+--------------------
+           66000.00
+(1 row)
+
+CALL
+psql:C:/Users/shanv/OneDrive/Desktop/DBMS Assignment/DBMS-Practical-Shanvi-Priya-Verma-11334/Unit_5/Unit_5_Q5_1.sql:143: NOTICE:  Rejected invalid salary input as expected.
+psql:C:/Users/shanv/OneDrive/Desktop/DBMS Assignment/DBMS-Practical-Shanvi-Priya-Verma-11334/Unit_5/Unit_5_Q5_1.sql:143: NOTICE:  Rejected invalid payroll date as expected.
+DO
+ full_name  | pay_month  | basic_pay | allowances | deductions | net_pay
+------------+------------+-----------+------------+------------+----------
+ Asha Rao   | 2026-12-01 |  60000.00 |   12000.00 |    6000.00 | 66000.00
+ Karan Shah | 2026-12-01 |  40000.00 |    4000.00 |    4000.00 | 40000.00
+(2 rows)

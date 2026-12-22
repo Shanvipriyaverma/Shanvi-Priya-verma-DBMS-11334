@@ -1,0 +1,46 @@
+psql:C:/Users/shanv/OneDrive/Desktop/DBMS Assignment/DBMS-Practical-Shanvi-Priya-Verma-11334/Unit_1/Unit_1_Q1_1.sql:34: NOTICE:  drop cascades to 7 other objects
+DETAIL:  drop cascades to table dbms_u1_q11.department
+drop cascades to table dbms_u1_q11.student
+drop cascades to table dbms_u1_q11.course
+drop cascades to table dbms_u1_q11.enrollment
+drop cascades to view dbms_u1_q11.student_academic_records
+drop cascades to view dbms_u1_q11.faculty_course_roster
+drop cascades to view dbms_u1_q11.exam_cell_results
+DROP SCHEMA
+CREATE SCHEMA
+SET
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+INSERT 0 2
+INSERT 0 2
+INSERT 0 2
+INSERT 0 3
+ set_config
+------------
+ 1
+(1 row)
+
+ student_id | full_name  | course_code |         title         | term | academic_year | grade
+------------+------------+-------------+-----------------------+------+---------------+-------
+          1 | Aarav Shah | CS101       | Database Fundamentals | Fall |          2026 | A
+(1 row)
+
+ course_code |         title         | term | academic_year | student_id | full_name
+-------------+-----------------------+------+---------------+------------+------------
+ BIO110      | Cell Biology          | Fall |          2026 |          2 | Mira Patel
+ CS101       | Database Fundamentals | Fall |          2026 |          1 | Aarav Shah
+ CS101       | Database Fundamentals | Fall |          2026 |          2 | Mira Patel
+(3 rows)
+
+ admission_number | full_name  | department_name  | course_code |         title         | term | academic_year | grade
+------------------+------------+------------------+-------------+-----------------------+------+---------------+-------
+ U1001            | Aarav Shah | Computer Science | CS101       | Database Fundamentals | Fall |          2026 | A
+ U1002            | Mira Patel | Computer Science | BIO110      | Cell Biology          | Fall |          2026 |
+ U1002            | Mira Patel | Computer Science | CS101       | Database Fundamentals | Fall |          2026 | B
+(3 rows)

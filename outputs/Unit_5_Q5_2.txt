@@ -1,0 +1,36 @@
+psql:C:/Users/shanv/OneDrive/Desktop/DBMS Assignment/DBMS-Practical-Shanvi-Priya-Verma-11334/Unit_5/Unit_5_Q5_2.sql:14: NOTICE:  drop cascades to 3 other objects
+DETAIL:  drop cascades to table dbms_u5_q52.product
+drop cascades to table dbms_u5_q52.product_audit
+drop cascades to function dbms_u5_q52.record_product_audit()
+DROP SCHEMA
+CREATE SCHEMA
+SET
+DO
+CREATE TABLE
+CREATE TABLE
+CREATE FUNCTION
+CREATE TRIGGER
+CREATE TRIGGER
+REVOKE
+REVOKE
+REVOKE
+REVOKE
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+INSERT 0 2
+psql:C:/Users/shanv/OneDrive/Desktop/DBMS Assignment/DBMS-Practical-Shanvi-Priya-Verma-11334/Unit_5/Unit_5_Q5_2.sql:125: NOTICE:  Permissions verified: stock update allowed; name update and auditor update denied.
+DO
+SET
+UPDATE 1
+DELETE 1
+RESET
+ audit_id | product_id | operation_type |                                    old_values                                     |                                    new_values                                     |            changed_at            |    changed_by
+----------+------------+----------------+-----------------------------------------------------------------------------------+-----------------------------------------------------------------------------------+----------------------------------+-------------------
+        1 |          1 | U              | {"stock": 15, "product_id": 1, "unit_price": 1200.00, "product_name": "Keyboard"} | {"stock": 13, "product_id": 1, "unit_price": 1250.00, "product_name": "Keyboard"} | 2026-12-22 22:19:28.735138+05:30 | inventory_manager
+        2 |          2 | D              | {"stock": 30, "product_id": 2, "unit_price": 700.00, "product_name": "Mouse"}     |                                                                                   | 2026-12-22 22:19:28.743297+05:30 | inventory_manager
+(2 rows)

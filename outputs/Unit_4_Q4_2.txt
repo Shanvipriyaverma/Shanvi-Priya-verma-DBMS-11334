@@ -1,0 +1,50 @@
+psql:C:/Users/shanv/OneDrive/Desktop/DBMS Assignment/DBMS-Practical-Shanvi-Priya-Verma-11334/Unit_4/Unit_4_Q4_2.sql:24: NOTICE:  drop cascades to 5 other objects
+DETAIL:  drop cascades to table dbms_u4_q42.order_line_1nf
+drop cascades to table dbms_u4_q42.customer
+drop cascades to table dbms_u4_q42.product
+drop cascades to table dbms_u4_q42.orders
+drop cascades to table dbms_u4_q42.order_item
+DROP SCHEMA
+CREATE SCHEMA
+SET
+CREATE TABLE
+INSERT 0 3
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+INSERT 0 2
+INSERT 0 2
+INSERT 0 3
+ order_id | order_date | customer_id | customer_name | customer_city
+----------+------------+-------------+---------------+---------------
+     7001 | 2026-10-10 |          41 | Anaya Shah    | Pune
+     7002 | 2026-10-11 |          42 | Dev Nair      | Mumbai
+(2 rows)
+
+ product_id | product_name | unit_price
+------------+--------------+------------
+        301 | Keyboard     |    1200.00
+        302 | Mouse        |     700.00
+(2 rows)
+
+ order_id | product_id | quantity
+----------+------------+----------
+     7001 |        301 |        1
+     7001 |        302 |        2
+     7002 |        301 |        1
+(3 rows)
+
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+INSERT 0 2
+INSERT 0 2
+INSERT 0 2
+INSERT 0 3
+ order_id | order_date | customer_id | customer_name | customer_city | product_id | product_name | unit_price | quantity
+----------+------------+-------------+---------------+---------------+------------+--------------+------------+----------
+     7001 | 2026-10-10 |          41 | Anaya Shah    | Pune          |        301 | Keyboard     |    1200.00 |        1
+     7001 | 2026-10-10 |          41 | Anaya Shah    | Pune          |        302 | Mouse        |     700.00 |        2
+     7002 | 2026-10-11 |          42 | Dev Nair      | Mumbai        |        301 | Keyboard     |    1200.00 |        1
+(3 rows)

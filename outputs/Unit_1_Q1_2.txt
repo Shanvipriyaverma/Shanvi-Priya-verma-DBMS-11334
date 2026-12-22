@@ -1,0 +1,64 @@
+psql:C:/Users/shanv/OneDrive/Desktop/DBMS Assignment/DBMS-Practical-Shanvi-Priya-Verma-11334/Unit_1/Unit_1_Q1_2.sql:25: NOTICE:  drop cascades to 6 other objects
+DETAIL:  drop cascades to table dbms_u1_q12.patient
+drop cascades to table dbms_u1_q12.doctor
+drop cascades to table dbms_u1_q12.appointment
+drop cascades to table dbms_u1_q12.prescription
+drop cascades to table dbms_u1_q12.prescription_item
+drop cascades to table dbms_u1_q12.billing
+DROP SCHEMA
+CREATE SCHEMA
+SET
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+    table_name     |   column_name   |        data_type         | is_nullable |         column_default
+-------------------+-----------------+--------------------------+-------------+--------------------------------
+ appointment       | appointment_id  | integer                  | NO          |
+ appointment       | patient_id      | integer                  | NO          |
+ appointment       | doctor_id       | integer                  | NO          |
+ appointment       | starts_at       | timestamp with time zone | NO          |
+ appointment       | status          | character varying        | NO          | 'scheduled'::character varying
+ appointment       | notes           | text                     | YES         |
+ billing           | bill_id         | integer                  | NO          |
+ billing           | appointment_id  | integer                  | NO          |
+ billing           | amount          | numeric                  | NO          |
+ billing           | status          | character varying        | NO          | 'unpaid'::character varying
+ billing           | issued_on       | date                     | NO          | CURRENT_DATE
+ billing           | paid_at         | timestamp with time zone | YES         |
+ doctor            | doctor_id       | integer                  | NO          |
+ doctor            | full_name       | character varying        | NO          |
+ doctor            | specialty       | character varying        | NO          |
+ doctor            | license_number  | character varying        | NO          |
+ doctor            | phone           | character varying        | YES         |
+ patient           | patient_id      | integer                  | NO          |
+ patient           | full_name       | character varying        | NO          |
+ patient           | date_of_birth   | date                     | NO          |
+ patient           | phone           | character varying        | NO          |
+ patient           | email           | character varying        | YES         |
+ patient           | created_at      | timestamp with time zone | NO          | CURRENT_TIMESTAMP
+ prescription      | prescription_id | integer                  | NO          |
+ prescription      | appointment_id  | integer                  | NO          |
+ prescription      | issued_on       | date                     | NO          | CURRENT_DATE
+ prescription      | notes           | text                     | YES         |
+ prescription_item | prescription_id | integer                  | NO          |
+ prescription_item | line_number     | smallint                 | NO          |
+ prescription_item | medicine_name   | character varying        | NO          |
+ prescription_item | dosage          | character varying        | NO          |
+ prescription_item | duration_days   | smallint                 | NO          |
+ prescription_item | instructions    | text                     | YES         |
+(33 rows)
+
+ patient_id | full_name |         starts_at         |  status   | prescription_id | amount | bill_status
+------------+-----------+---------------------------+-----------+-----------------+--------+-------------
+          1 | Anika Rao | 2026-12-23 10:30:00+05:30 | scheduled |               1 | 650.00 | unpaid
+(1 row)

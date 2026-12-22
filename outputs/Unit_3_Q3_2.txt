@@ -1,0 +1,53 @@
+psql:C:/Users/shanv/OneDrive/Desktop/DBMS Assignment/DBMS-Practical-Shanvi-Priya-Verma-11334/Unit_3/Unit_3_Q3_2.sql:13: NOTICE:  drop cascades to 4 other objects
+DETAIL:  drop cascades to table dbms_u3_q32.customer
+drop cascades to table dbms_u3_q32.product
+drop cascades to table dbms_u3_q32.orders
+drop cascades to table dbms_u3_q32.order_item
+DROP SCHEMA
+CREATE SCHEMA
+SET
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+INSERT 0 5
+INSERT 0 5
+INSERT 0 5
+INSERT 0 8
+ customer_id | full_name  | order_total
+-------------+------------+-------------
+           1 | Anaya Shah |    15500.00
+           2 | Dev Nair   |    26200.00
+           3 | Ira Mehta  |      800.00
+           4 | Kian Das   |      700.00
+           5 | Mira Roy   |        0.00
+(5 rows)
+
+ product_id | product_name
+------------+--------------
+          5 | Webcam
+(1 row)
+
+ order_id | full_name | order_total
+----------+-----------+-------------
+        3 | Dev Nair  |    26200.00
+(1 row)
+
+ revenue_month | revenue
+---------------+----------
+ 2026-01-01    | 39900.00
+ 2026-02-01    |  2500.00
+(2 rows)
+
+  category   |  sales
+-------------+----------
+ Electronics | 37500.00
+ Accessories |  4500.00
+ Stationery  |  1200.00
+(3 rows)
+
+ customer_id | full_name  |  spend
+-------------+------------+----------
+           2 | Dev Nair   | 26200.00
+           1 | Anaya Shah | 15500.00
+(2 rows)

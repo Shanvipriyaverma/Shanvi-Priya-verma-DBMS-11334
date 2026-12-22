@@ -1,0 +1,31 @@
+psql:C:/Users/shanv/OneDrive/Desktop/DBMS Assignment/DBMS-Practical-Shanvi-Priya-Verma-11334/Unit_4/Unit_4_Q4_1.sql:23: NOTICE:  drop cascades to 2 other objects
+DETAIL:  drop cascades to table dbms_u4_q41.functional_dependency
+drop cascades to table dbms_u4_q41.university_record
+DROP SCHEMA
+CREATE SCHEMA
+SET
+CREATE TABLE
+INSERT 0 5
+                                     closure_of_student_id_and_course_id
+-------------------------------------------------------------------------------------------------------------
+ {course_id,course_name,department_id,department_name,faculty_id,faculty_name,grade,student_id,student_name}
+(1 row)
+
+                  closure_of_student_id
+---------------------------------------------------------
+ {department_id,department_name,student_id,student_name}
+(1 row)
+
+              closure_of_course_id
+-------------------------------------------------
+ {course_id,course_name,faculty_id,faculty_name}
+(1 row)
+
+CREATE TABLE
+INSERT 0 3
+ student_id | student_name | department_id | department_name  | course_id | course_name | faculty_id | faculty_name | grade
+------------+--------------+---------------+------------------+-----------+-------------+------------+--------------+-------
+        101 | Aarav Shah   |            10 | Computer Science |       501 | Databases   |        901 | Dr. Rao      | A
+        101 | Aarav Shah   |            10 | Computer Science |       502 | Algorithms  |        902 | Dr. Sen      | B
+        102 | Mira Patel   |            20 | Biology          |       501 | Databases   |        901 | Dr. Rao      | A
+(3 rows)

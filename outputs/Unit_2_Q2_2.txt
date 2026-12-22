@@ -1,0 +1,26 @@
+psql:C:/Users/shanv/OneDrive/Desktop/DBMS Assignment/DBMS-Practical-Shanvi-Priya-Verma-11334/Unit_2/Unit_2_Q2_2.sql:15: NOTICE:  drop cascades to 5 other objects
+DETAIL:  drop cascades to table dbms_u2_q22.student
+drop cascades to table dbms_u2_q22.subject
+drop cascades to table dbms_u2_q22.exam
+drop cascades to table dbms_u2_q22.question
+drop cascades to table dbms_u2_q22.student_response
+DROP SCHEMA
+CREATE SCHEMA
+SET
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+INSERT 0 2
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+psql:C:/Users/shanv/OneDrive/Desktop/DBMS Assignment/DBMS-Practical-Shanvi-Priya-Verma-11334/Unit_2/Unit_2_Q2_2.sql:99: NOTICE:  Rejected invalid marks: CHECK constraint enforced.
+psql:C:/Users/shanv/OneDrive/Desktop/DBMS Assignment/DBMS-Practical-Shanvi-Priya-Verma-11334/Unit_2/Unit_2_Q2_2.sql:99: NOTICE:  Rejected unknown student: foreign key enforced.
+DO
+ full_name | subject_code |         starts_at         | question_number |     answer_text     | marks_awarded
+-----------+--------------+---------------------------+-----------------+---------------------+---------------
+ Dev Nair  | DB201        | 2026-12-22 09:00:00+05:30 |               1 | A minimal superkey. |          8.00
+(1 row)

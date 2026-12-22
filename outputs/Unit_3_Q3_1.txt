@@ -1,0 +1,58 @@
+psql:C:/Users/shanv/OneDrive/Desktop/DBMS Assignment/DBMS-Practical-Shanvi-Priya-Verma-11334/Unit_3/Unit_3_Q3_1.sql:12: NOTICE:  drop cascades to 5 other objects
+DETAIL:  drop cascades to table dbms_u3_q31.department
+drop cascades to table dbms_u3_q31.student
+drop cascades to table dbms_u3_q31.faculty
+drop cascades to table dbms_u3_q31.course
+drop cascades to table dbms_u3_q31.enrollment
+DROP SCHEMA
+CREATE SCHEMA
+SET
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+ALTER TABLE
+ALTER TABLE
+INSERT 0 3
+INSERT 0 9
+INSERT 0 4
+INSERT 0 6
+INSERT 0 12
+UPDATE 1
+DELETE 1
+psql:C:/Users/shanv/OneDrive/Desktop/DBMS Assignment/DBMS-Practical-Shanvi-Priya-Verma-11334/Unit_3/Unit_3_Q3_1.sql:123: NOTICE:  Rejected invalid grade Z: CHECK constraint enforced.
+DO
+CREATE TABLE
+DROP TABLE
+ department_code | student_count
+-----------------+---------------
+ BIO             |             2
+ CSE             |             3
+ ECE             |             3
+(3 rows)
+
+ department_count
+------------------
+                3
+(1 row)
+
+ remaining_student_count
+-------------------------
+                       8
+(1 row)
+
+ faculty_count
+---------------
+             4
+(1 row)
+
+ course_count
+--------------
+            6
+(1 row)
+
+ enrollment_count
+------------------
+               12
+(1 row)
